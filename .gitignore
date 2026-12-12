@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+*.bundle
+bundle/
+__pycache__/
+download-kit.sh
